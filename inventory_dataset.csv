@@ -1,0 +1,101 @@
+,quality_choice,grade,finish,thickness_mm,width_mm,deffects,weight_kg,rp02,rm,quantity,ag,ai,article_id,reserved,coating,supplier
+0,3rd,C200S,pickled and annealed,2.77,1100,Longitudinal or transverse cracks,13983,333.6,606.2,0,16.11,54.0,,None,None,supplier 1
+1,3rd,C300S,unpickled,2.65,1075,Longitudinal or transverse cracks,13047,717.7,0.0,0,16.11,46.0,,None,None,supplier 1
+2,3rd,C100S,pickled and annealed,2.2,1100,Edge defects - FS-edge cracks,14155,368.9,0.0,11,0.0,61.00000000000001,,None,None,supplier 1
+3,2nd,C100S,pickled,2.86,1100,Longitudinal or transverse cracks,11381,368.9,601.7,23,0.0,62.0,,None,None,supplier 1
+4,1st,C300S,unpickled,2.88,1050,Nominal mass (weight) is exceeded,10072,0.0,1213.0,23,0.0,41.0,,None,None,supplier 1
+5,2nd,C200S,pickled,2.51,1000,Longitudinal or transverse cracks,12863,0.0,606.2,0,0.0,59.0,,None,None,supplier 1
+6,1st,C100S,pickled,2.69,1150,Nominal mass (weight) is exceeded,8936,0.0,606.2,11,15.05,66.0,,None,None,supplier 1
+7,2nd,C300S,pickled and annealed,2.98,1000,Nominal mass (weight) is exceeded,9810,0.0,601.7,23,15.05,42.0,,None,None,supplier 1
+8,3rd,C200S,pickled,2.03,1050,Longitudinal or transverse cracks,5491,368.9,601.7,23,0.0,64.0,,None,None,supplier 1
+9,3rd,C300S,pickled,2.54,1050,Longitudinal or transverse cracks,11415,368.9,606.2,0,15.05,67.0,,None,None,supplier 1
+10,2nd,C100S,pickled and annealed,2.31,1050,Edge defects - FS-edge cracks,14758,333.6,0.0,0,0.0,61.00000000000001,,None,None,supplier 1
+11,1st,C100S,unpickled,2.55,1050,Nominal mass (weight) is exceeded,13400,717.7,606.2,0,15.05,47.0,,None,None,supplier 1
+12,3rd,C100S,pickled and annealed,2.52,1100,Longitudinal or transverse cracks,12787,368.9,0.0,25,16.11,50.0,,None,None,supplier 1
+13,2nd,C200S,unpickled,2.46,1000,Nominal mass (weight) is exceeded,8391,368.9,601.7,23,0.0,53.0,,None,None,supplier 1
+14,3rd,C100S,pickled and annealed,2.74,1100,Longitudinal or transverse cracks,10409,0.0,601.7,11,6.858,62.0,,None,None,supplier 1
+15,2nd,C100S,pickled,2.27,1150,Nominal mass (weight) is exceeded,5951,0.0,601.7,0,6.858,61.00000000000001,,None,None,supplier 1
+16,2nd,C300S,unpickled,2.08,1150,Edge defects - FS-edge cracks,8240,333.6,601.7,23,15.05,68.0,,None,None,supplier 1
+17,1st,C300S,pickled and annealed,2.29,1050,Longitudinal or transverse cracks,14139,368.9,606.2,23,16.11,66.0,,None,None,supplier 1
+18,3rd,C100S,unpickled,2.19,1050,Longitudinal or transverse cracks,7304,333.6,1213.0,11,0.0,64.0,,None,None,supplier 1
+19,2nd,C100S,pickled and annealed,2.14,1000,Edge defects - FS-edge cracks,13518,368.9,1213.0,23,16.11,55.0,,None,None,supplier 1
+20,1st,C100S,pickled,2.84,1150,Longitudinal or transverse cracks,12010,717.7,1213.0,11,6.858,68.0,,None,None,supplier 1
+21,2nd,C200S,pickled and annealed,2.88,1050,Nominal mass (weight) is exceeded,6665,717.7,1213.0,0,16.11,51.00000000000001,,None,None,supplier 1
+22,1st,C100S,pickled and annealed,2.51,1050,Longitudinal or transverse cracks,14839,0.0,606.2,0,15.05,41.0,,None,None,supplier 1
+23,3rd,C200S,pickled,2.22,1050,Longitudinal or transverse cracks,10959,368.9,606.2,23,0.0,51.00000000000001,,None,None,supplier 1
+24,2nd,C200S,unpickled,2.83,1100,Nominal mass (weight) is exceeded,14688,333.6,606.2,0,16.11,57.0,,None,None,supplier 1
+25,3rd,C300S,pickled,2.32,1150,Longitudinal or transverse cracks,5979,717.7,601.7,25,16.11,65.0,,None,None,supplier 1
+26,3rd,C100S,pickled and annealed,2.48,1050,Edge defects - FS-edge cracks,10499,333.6,1213.0,11,15.05,59.0,,None,None,supplier 1
+27,2nd,C300S,pickled and annealed,2.21,1100,Nominal mass (weight) is exceeded,10723,368.9,1213.0,25,6.858,42.0,,None,None,supplier 1
+28,2nd,C100S,unpickled,2.75,1100,Longitudinal or transverse cracks,10262,368.9,0.0,11,6.858,49.0,,None,None,supplier 1
+29,3rd,C200S,pickled,2.75,1075,Edge defects - FS-edge cracks,8118,0.0,601.7,0,0.0,69.0,,None,None,supplier 1
+30,3rd,C100S,unpickled,2.89,1075,Nominal mass (weight) is exceeded,5011,0.0,606.2,11,0.0,53.0,,None,None,supplier 1
+31,1st,C100S,pickled and annealed,2.32,1150,Nominal mass (weight) is exceeded,8410,333.6,601.7,25,6.858,47.99999999999999,,None,None,supplier 1
+32,3rd,C300S,pickled,2.53,1100,Longitudinal or transverse cracks,5124,0.0,601.7,25,15.05,41.0,,None,None,supplier 1
+33,2nd,C100S,pickled and annealed,2.18,1075,Nominal mass (weight) is exceeded,12071,368.9,1213.0,25,16.11,54.0,,None,None,supplier 1
+34,2nd,C100S,pickled,2.75,1000,Edge defects - FS-edge cracks,13321,368.9,606.2,11,16.11,45.0,,None,None,supplier 1
+35,2nd,C300S,unpickled,2.43,1000,Longitudinal or transverse cracks,7968,717.7,1213.0,0,0.0,47.0,,None,None,supplier 1
+36,1st,C300S,pickled,2.82,1050,Edge defects - FS-edge cracks,12702,717.7,0.0,23,16.11,54.0,,None,None,supplier 1
+37,1st,C200S,pickled and annealed,2.8,1050,Edge defects - FS-edge cracks,5915,717.7,601.7,0,15.05,57.99999999999999,,None,None,supplier 1
+38,1st,C100S,pickled,2.01,1050,Longitudinal or transverse cracks,8047,333.6,601.7,23,16.11,67.0,,None,None,supplier 1
+39,2nd,C300S,unpickled,2.3,1000,Longitudinal or transverse cracks,7772,0.0,0.0,25,0.0,59.0,,None,None,supplier 1
+40,3rd,C200S,unpickled,2.12,1075,Longitudinal or transverse cracks,9995,368.9,0.0,11,15.05,70.0,,None,None,supplier 1
+41,1st,C100S,pickled and annealed,2.37,1075,Edge defects - FS-edge cracks,9774,368.9,606.2,11,16.11,63.0,,None,None,supplier 1
+42,2nd,C100S,pickled and annealed,2.43,1150,Nominal mass (weight) is exceeded,11360,368.9,606.2,23,16.11,51.00000000000001,,None,None,supplier 1
+43,3rd,C100S,unpickled,2.08,1100,Longitudinal or transverse cracks,8261,333.6,1213.0,23,15.05,41.0,,None,None,supplier 1
+44,3rd,C100S,pickled and annealed,2.75,1050,Edge defects - FS-edge cracks,9110,368.9,1213.0,23,16.11,57.99999999999999,,None,None,supplier 1
+45,2nd,C300S,unpickled,2.72,1150,Longitudinal or transverse cracks,13667,0.0,606.2,11,0.0,55.0,,None,None,supplier 1
+46,3rd,C100S,pickled and annealed,2.74,1000,Longitudinal or transverse cracks,6947,717.7,606.2,23,6.858,45.0,,None,None,supplier 1
+47,3rd,C100S,pickled,2.48,1150,Nominal mass (weight) is exceeded,8786,717.7,1213.0,0,0.0,42.0,,None,None,supplier 1
+48,1st,C300S,pickled,2.48,1150,Nominal mass (weight) is exceeded,14311,368.9,1213.0,25,15.05,46.0,,None,None,supplier 1
+49,1st,C100S,pickled,2.79,1050,Nominal mass (weight) is exceeded,8048,0.0,0.0,0,15.05,52.0,,None,None,supplier 1
+0,None,HDC,Oiled,,,None,24469,,,52,,,23048203,NOT RESERVED,None,supplier 2
+1,None,S235JR,Oiled,,,None,16984,,,41,,,23040547,NOT RESERVED,None,supplier 2
+2,None,S235JR,Painted,,,None,9162,,,28,,,23046057,NOT RESERVED,None,supplier 2
+3,None,DX51D ,Oiled,,,None,12119,,,66,,,23041966,VANILLA,AZ150,supplier 2
+4,None,HDC,Painted,,,None,17260,,,26,,,23043884,NOT RESERVED,None,supplier 2
+5,None,DX51D ,Oiled,,,None,23258,,,60,,,23048868,VANILLA,Z140,supplier 2
+6,None,HDC,Oiled,,,None,20994,,,93,,,23046459,VANILLA,None,supplier 2
+7,None,HDC,Oiled,,,None,22325,,,73,,,23043788,NOT RESERVED,None,supplier 2
+8,None,S235JR,Oiled,,,None,10571,,,60,,,23044935,NOT RESERVED,None,supplier 2
+9,None,DX51D ,Oiled,,,None,12999,,,95,,,23049059,VANILLA,Z140,supplier 2
+10,None,HDC,Oiled,,,None,15862,,,59,,,23047860,NOT RESERVED,None,supplier 2
+11,None,DX51D ,Painted,,,None,9217,,,72,,,23047939,NOT RESERVED,AZ150,supplier 2
+12,None,S235JR,Oiled,,,None,15881,,,36,,,23047348,NOT RESERVED,None,supplier 2
+13,None,HDC,Painted,,,None,23915,,,30,,,23045961,VANILLA,None,supplier 2
+14,None,S235JR,Painted,,,None,15741,,,71,,,23042649,NOT RESERVED,None,supplier 2
+15,None,S235JR,Oiled,,,None,15717,,,54,,,23048176,VANILLA,None,supplier 2
+16,None,S235JR,Painted,,,None,23967,,,10,,,23043667,NOT RESERVED,None,supplier 2
+17,None,HDC,Oiled,,,None,21346,,,58,,,23046190,VANILLA,None,supplier 2
+18,None,S235JR,Oiled,,,None,10389,,,22,,,23044291,NOT RESERVED,None,supplier 2
+19,None,S235JR,Oiled,,,None,18501,,,94,,,23046841,VANILLA,None,supplier 2
+20,None,S235JR,Oiled,,,None,14277,,,33,,,23041008,VANILLA,None,supplier 2
+21,None,S235JR,Oiled,,,None,24951,,,98,,,23041560,NOT RESERVED,None,supplier 2
+22,None,HDC,Painted,,,None,15121,,,12,,,23043638,NOT RESERVED,None,supplier 2
+23,None,DX51D ,Oiled,,,None,17933,,,72,,,23041902,NOT RESERVED,AZ150,supplier 2
+24,None,DX51D ,Oiled,,,None,20304,,,82,,,23049627,VANILLA,AZ150,supplier 2
+25,None,HDC,Oiled,,,None,20027,,,96,,,23044610,VANILLA,None,supplier 2
+26,None,DX51D ,Oiled,,,None,23131,,,34,,,23049106,NOT RESERVED,Z140,supplier 2
+27,None,S235JR,Painted,,,None,6113,,,29,,,23048028,NOT RESERVED,None,supplier 2
+28,None,DX51D ,Oiled,,,None,9037,,,78,,,23045099,NOT RESERVED,AZ150,supplier 2
+29,None,S235JR,Oiled,,,None,24331,,,31,,,23046741,VANILLA,None,supplier 2
+30,None,DX51D ,Painted,,,None,11898,,,21,,,23047239,VANILLA,Z140,supplier 2
+31,None,DX51D ,Oiled,,,None,21609,,,33,,,23049907,NOT RESERVED,AZ150,supplier 2
+32,None,S235JR,Painted,,,None,19165,,,67,,,23044447,VANILLA,None,supplier 2
+33,None,HDC,Oiled,,,None,18716,,,64,,,23047489,NOT RESERVED,None,supplier 2
+34,None,S235JR,Oiled,,,None,7025,,,33,,,23040273,VANILLA,None,supplier 2
+35,None,DX51D ,Painted,,,None,14796,,,76,,,23040905,VANILLA,Z140,supplier 2
+36,None,DX51D ,Oiled,,,None,21149,,,62,,,23043967,NOT RESERVED,Z140,supplier 2
+37,None,S235JR,Painted,,,None,16393,,,68,,,23045724,VANILLA,None,supplier 2
+38,None,HDC,Oiled,,,None,21321,,,93,,,23049672,VANILLA,None,supplier 2
+39,None,DX51D ,Oiled,,,None,22395,,,62,,,23049617,NOT RESERVED,AZ150,supplier 2
+40,None,DX51D ,Painted,,,None,9355,,,64,,,23043836,VANILLA,AZ150,supplier 2
+41,None,S235JR,Painted,,,None,10143,,,78,,,23049333,NOT RESERVED,None,supplier 2
+42,None,HDC,Oiled,,,None,17001,,,62,,,23041897,VANILLA,None,supplier 2
+43,None,S235JR,Oiled,,,None,6034,,,50,,,23040756,NOT RESERVED,None,supplier 2
+44,None,DX51D ,Oiled,,,None,15230,,,95,,,23041086,NOT RESERVED,AZ150,supplier 2
+45,None,DX51D ,Oiled,,,None,9940,,,96,,,23047543,NOT RESERVED,Z140,supplier 2
+46,None,DX51D ,Painted,,,None,23884,,,51,,,23045292,NOT RESERVED,AZ150,supplier 2
+47,None,S235JR,Oiled,,,None,5302,,,12,,,23047408,VANILLA,None,supplier 2
+48,None,DX51D ,Oiled,,,None,16927,,,69,,,23043348,VANILLA,Z140,supplier 2
+49,None,HDC,Oiled,,,None,11191,,,75,,,23043386,VANILLA,None,supplier 2
